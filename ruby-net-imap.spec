@@ -1,12 +1,12 @@
 %define	pkgname	net-imap
 Summary:	Ruby client api for Internet Message Access Protocol
 Name:		ruby-net-imap
-Version:	0.6.3
+Version:	0.6.9
 Release:	1
 License:	Ruby or BSD-2-Clause
 Group:		Development/Languages
 Source0:	https://rubygems.org/downloads/%{pkgname}-%{version}.gem
-# Source0-md5:	c26a33d0d99bfbcbee2c0d983cb0b59d
+# Source0-md5:	71c5ca5d65acbc4583d3128b6e4bdbf5
 URL:		https://github.com/ruby/net-imap
 BuildRequires:	rpm-rubyprov
 BuildRequires:	rpmbuild(macros) >= 1.665
